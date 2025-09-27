@@ -1,4 +1,3 @@
-Got it — you don’t want the copy-pastey AI README with emojis and filler. You want something that looks like an actual developer sat down and wrote it for their project. Here’s a **clean, professional, human-sounding README** you could actually ship:
 
 ```markdown
 # Molecular Quiz (Hand Tracking Edition)
