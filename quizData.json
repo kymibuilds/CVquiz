@@ -1,0 +1,296 @@
+[
+  {
+    "id": 1,
+    "type": "molecule_build",
+    "question": "Form water (H2O)",
+    "atoms": [
+      { "element": "H", "count": 2 },
+      { "element": "O", "count": 1 }
+    ],
+    "expected_bonds": [
+      { "between": ["H", "O"] },
+      { "between": ["H", "O"] }
+    ]
+  },
+  {
+    "id": 2,
+    "type": "molecule_build",
+    "question": "Form carbon dioxide (CO2)",
+    "atoms": [
+      { "element": "C", "count": 1 },
+      { "element": "O", "count": 2 }
+    ],
+    "expected_bonds": [
+      { "between": ["C", "O"] },
+      { "between": ["C", "O"] }
+    ]
+  },
+  {
+    "id": 3,
+    "type": "molecule_build",
+    "question": "Form methane (CH4)",
+    "atoms": [
+      { "element": "C", "count": 1 },
+      { "element": "H", "count": 4 }
+    ],
+    "expected_bonds": [
+      { "between": ["C", "H"] },
+      { "between": ["C", "H"] },
+      { "between": ["C", "H"] },
+      { "between": ["C", "H"] }
+    ]
+  },
+  {
+    "id": 4,
+    "type": "molecule_build",
+    "question": "Form ammonia (NH3)",
+    "atoms": [
+      { "element": "N", "count": 1 },
+      { "element": "H", "count": 3 }
+    ],
+    "expected_bonds": [
+      { "between": ["N", "H"] },
+      { "between": ["N", "H"] },
+      { "between": ["N", "H"] }
+    ]
+  },
+  {
+    "id": 5,
+    "type": "molecule_build",
+    "question": "Form oxygen gas (O2)",
+    "atoms": [
+      { "element": "O", "count": 2 }
+    ],
+    "expected_bonds": [
+      { "between": ["O", "O"] }
+    ]
+  },
+  {
+    "id": 6,
+    "type": "molecule_build",
+    "question": "Form hydrogen gas (H2)",
+    "atoms": [
+      { "element": "H", "count": 2 }
+    ],
+    "expected_bonds": [
+      { "between": ["H", "H"] }
+    ]
+  },
+  {
+    "id": 7,
+    "type": "molecule_build",
+    "question": "Form nitrogen gas (N2)",
+    "atoms": [
+      { "element": "N", "count": 2 }
+    ],
+    "expected_bonds": [
+      { "between": ["N", "N"] }
+    ]
+  },
+  {
+    "id": 8,
+    "type": "molecule_build",
+    "question": "Form ozone (O3)",
+    "atoms": [
+      { "element": "O", "count": 3 }
+    ],
+    "expected_bonds": [
+      { "between": ["O", "O"] },
+      { "between": ["O", "O"] }
+    ]
+  },
+  {
+    "id": 9,
+    "type": "molecule_build",
+    "question": "Form hydrogen chloride (HCl)",
+    "atoms": [
+      { "element": "H", "count": 1 },
+      { "element": "Cl", "count": 1 }
+    ],
+    "expected_bonds": [
+      { "between": ["H", "Cl"] }
+    ]
+  },
+  {
+    "id": 10,
+    "type": "molecule_build",
+    "question": "Form sulfur dioxide (SO2)",
+    "atoms": [
+      { "element": "S", "count": 1 },
+      { "element": "O", "count": 2 }
+    ],
+    "expected_bonds": [
+      { "between": ["S", "O"] },
+      { "between": ["S", "O"] }
+    ]
+  },
+  {
+    "id": 11,
+    "type": "equation",
+    "question": "Balance: H2 + O2 → ?",
+    "reactants": [
+      { "formula": "H2", "count": 1 },
+      { "formula": "O2", "count": 1 }
+    ],
+    "products": [
+      { "formula": "H2O", "count": 2 }
+    ],
+    "atoms": [
+      { "element": "H" },
+      { "element": "O" }
+    ]
+  },
+  {
+    "id": 12,
+    "type": "equation",
+    "question": "Balance: C + O2 → ?",
+    "reactants": [
+      { "formula": "C", "count": 1 },
+      { "formula": "O2", "count": 1 }
+    ],
+    "products": [
+      { "formula": "CO2", "count": 1 }
+    ],
+    "atoms": [
+      { "element": "C" },
+      { "element": "O" }
+    ]
+  },
+  {
+    "id": 13,
+    "type": "equation",
+    "question": "Balance: N2 + H2 → ?",
+    "reactants": [
+      { "formula": "N2", "count": 1 },
+      { "formula": "H2", "count": 3 }
+    ],
+    "products": [
+      { "formula": "NH3", "count": 2 }
+    ],
+    "atoms": [
+      { "element": "N" },
+      { "element": "H" }
+    ]
+  },
+  {
+    "id": 14,
+    "type": "equation",
+    "question": "Balance: CH4 + O2 → ?",
+    "reactants": [
+      { "formula": "CH4", "count": 1 },
+      { "formula": "O2", "count": 2 }
+    ],
+    "products": [
+      { "formula": "CO2", "count": 1 },
+      { "formula": "H2O", "count": 2 }
+    ],
+    "atoms": [
+      { "element": "C" },
+      { "element": "H" },
+      { "element": "O" }
+    ]
+  },
+  {
+    "id": 15,
+    "type": "equation",
+    "question": "Balance: 2HCl + NaOH → ?",
+    "reactants": [
+      { "formula": "HCl", "count": 2 },
+      { "formula": "NaOH", "count": 1 }
+    ],
+    "products": [
+      { "formula": "NaCl", "count": 1 },
+      { "formula": "H2O", "count": 1 }
+    ],
+    "atoms": [
+      { "element": "H" },
+      { "element": "Cl" },
+      { "element": "Na" },
+      { "element": "O" }
+    ]
+  },
+  {
+    "id": 16,
+    "type": "equation",
+    "question": "Balance: CaCO3 → ?",
+    "reactants": [
+      { "formula": "CaCO3", "count": 1 }
+    ],
+    "products": [
+      { "formula": "CaO", "count": 1 },
+      { "formula": "CO2", "count": 1 }
+    ],
+    "atoms": [
+      { "element": "Ca" },
+      { "element": "C" },
+      { "element": "O" }
+    ]
+  },
+  {
+    "id": 17,
+    "type": "equation",
+    "question": "Balance: Fe + O2 → ?",
+    "reactants": [
+      { "formula": "Fe", "count": 4 },
+      { "formula": "O2", "count": 3 }
+    ],
+    "products": [
+      { "formula": "Fe2O3", "count": 2 }
+    ],
+    "atoms": [
+      { "element": "Fe" },
+      { "element": "O" }
+    ]
+  },
+  {
+    "id": 18,
+    "type": "equation",
+    "question": "Balance: 2KClO3 → ?",
+    "reactants": [
+      { "formula": "KClO3", "count": 2 }
+    ],
+    "products": [
+      { "formula": "KCl", "count": 2 },
+      { "formula": "O2", "count": 3 }
+    ],
+    "atoms": [
+      { "element": "K" },
+      { "element": "Cl" },
+      { "element": "O" }
+    ]
+  },
+  {
+    "id": 19,
+    "type": "equation",
+    "question": "Balance: Zn + HCl → ?",
+    "reactants": [
+      { "formula": "Zn", "count": 1 },
+      { "formula": "HCl", "count": 2 }
+    ],
+    "products": [
+      { "formula": "ZnCl2", "count": 1 },
+      { "formula": "H2", "count": 1 }
+    ],
+    "atoms": [
+      { "element": "Zn" },
+      { "element": "H" },
+      { "element": "Cl" }
+    ]
+  },
+  {
+    "id": 20,
+    "type": "equation",
+    "question": "Balance: 2Na + Cl2 → ?",
+    "reactants": [
+      { "formula": "Na", "count": 2 },
+      { "formula": "Cl2", "count": 1 }
+    ],
+    "products": [
+      { "formula": "NaCl", "count": 2 }
+    ],
+    "atoms": [
+      { "element": "Na" },
+      { "element": "Cl" }
+    ]
+  }
+]

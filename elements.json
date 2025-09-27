@@ -1,0 +1,1046 @@
+{
+  "H": {
+    "name": "Hydrogen",
+    "color": [
+      255,
+      255,
+      255
+    ],
+    "radius": 20
+  },
+  "He": {
+    "name": "Helium",
+    "color": [
+      217,
+      255,
+      255
+    ],
+    "radius": 20
+  },
+  "Li": {
+    "name": "Lithium",
+    "color": [
+      204,
+      128,
+      255
+    ],
+    "radius": 25
+  },
+  "Be": {
+    "name": "Beryllium",
+    "color": [
+      194,
+      255,
+      0
+    ],
+    "radius": 25
+  },
+  "B": {
+    "name": "Boron",
+    "color": [
+      255,
+      181,
+      181
+    ],
+    "radius": 25
+  },
+  "C": {
+    "name": "Carbon",
+    "color": [
+      0,
+      0,
+      0
+    ],
+    "radius": 30
+  },
+  "N": {
+    "name": "Nitrogen",
+    "color": [
+      48,
+      80,
+      248
+    ],
+    "radius": 30
+  },
+  "O": {
+    "name": "Oxygen",
+    "color": [
+      255,
+      13,
+      13
+    ],
+    "radius": 30
+  },
+  "F": {
+    "name": "Fluorine",
+    "color": [
+      144,
+      224,
+      80
+    ],
+    "radius": 30
+  },
+  "Ne": {
+    "name": "Neon",
+    "color": [
+      179,
+      227,
+      245
+    ],
+    "radius": 30
+  },
+  "Na": {
+    "name": "Na",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Mg": {
+    "name": "Mg",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Al": {
+    "name": "Al",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Si": {
+    "name": "Si",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "P": {
+    "name": "P",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "S": {
+    "name": "S",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Cl": {
+    "name": "Cl",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Ar": {
+    "name": "Ar",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "K": {
+    "name": "K",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Ca": {
+    "name": "Ca",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Sc": {
+    "name": "Sc",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Ti": {
+    "name": "Ti",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "V": {
+    "name": "V",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Cr": {
+    "name": "Cr",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Mn": {
+    "name": "Mn",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Fe": {
+    "name": "Fe",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Co": {
+    "name": "Co",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Ni": {
+    "name": "Ni",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Cu": {
+    "name": "Cu",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Zn": {
+    "name": "Zn",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Ga": {
+    "name": "Ga",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Ge": {
+    "name": "Ge",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "As": {
+    "name": "As",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Se": {
+    "name": "Se",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Br": {
+    "name": "Br",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Kr": {
+    "name": "Kr",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Rb": {
+    "name": "Rb",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Sr": {
+    "name": "Sr",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Y": {
+    "name": "Y",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Zr": {
+    "name": "Zr",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Nb": {
+    "name": "Nb",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Mo": {
+    "name": "Mo",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Tc": {
+    "name": "Tc",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Ru": {
+    "name": "Ru",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Rh": {
+    "name": "Rh",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Pd": {
+    "name": "Pd",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Ag": {
+    "name": "Ag",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Cd": {
+    "name": "Cd",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "In": {
+    "name": "In",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Sn": {
+    "name": "Sn",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Sb": {
+    "name": "Sb",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Te": {
+    "name": "Te",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "I": {
+    "name": "I",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Xe": {
+    "name": "Xe",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Cs": {
+    "name": "Cs",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Ba": {
+    "name": "Ba",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "La": {
+    "name": "La",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Ce": {
+    "name": "Ce",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Pr": {
+    "name": "Pr",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Nd": {
+    "name": "Nd",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Pm": {
+    "name": "Pm",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Sm": {
+    "name": "Sm",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Eu": {
+    "name": "Eu",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Gd": {
+    "name": "Gd",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Tb": {
+    "name": "Tb",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Dy": {
+    "name": "Dy",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Ho": {
+    "name": "Ho",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Er": {
+    "name": "Er",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Tm": {
+    "name": "Tm",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Yb": {
+    "name": "Yb",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Lu": {
+    "name": "Lu",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Hf": {
+    "name": "Hf",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Ta": {
+    "name": "Ta",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "W": {
+    "name": "W",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Re": {
+    "name": "Re",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Os": {
+    "name": "Os",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Ir": {
+    "name": "Ir",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Pt": {
+    "name": "Pt",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Au": {
+    "name": "Au",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Hg": {
+    "name": "Hg",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Tl": {
+    "name": "Tl",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Pb": {
+    "name": "Pb",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Bi": {
+    "name": "Bi",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Po": {
+    "name": "Po",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "At": {
+    "name": "At",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Rn": {
+    "name": "Rn",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Fr": {
+    "name": "Fr",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Ra": {
+    "name": "Ra",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Ac": {
+    "name": "Ac",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Th": {
+    "name": "Th",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Pa": {
+    "name": "Pa",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "U": {
+    "name": "U",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Np": {
+    "name": "Np",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Pu": {
+    "name": "Pu",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Am": {
+    "name": "Am",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Cm": {
+    "name": "Cm",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Bk": {
+    "name": "Bk",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Cf": {
+    "name": "Cf",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Es": {
+    "name": "Es",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Fm": {
+    "name": "Fm",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Md": {
+    "name": "Md",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "No": {
+    "name": "No",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Lr": {
+    "name": "Lr",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Rf": {
+    "name": "Rf",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Db": {
+    "name": "Db",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Sg": {
+    "name": "Sg",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Bh": {
+    "name": "Bh",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Hs": {
+    "name": "Hs",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Mt": {
+    "name": "Mt",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Ds": {
+    "name": "Ds",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Rg": {
+    "name": "Rg",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Cn": {
+    "name": "Cn",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Fl": {
+    "name": "Fl",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Lv": {
+    "name": "Lv",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Ts": {
+    "name": "Ts",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  },
+  "Og": {
+    "name": "Og",
+    "color": [
+      200,
+      200,
+      200
+    ],
+    "radius": 30
+  }
+}

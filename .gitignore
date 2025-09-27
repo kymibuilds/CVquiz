@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+hand_tracking_env/
+
+# VSCode settings (optional)
+.vscode/
+
+# OS-specific files (optional)
+.DS_Store
+Thumbs.db
